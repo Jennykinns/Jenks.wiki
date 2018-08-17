@@ -49,6 +49,17 @@ Structures
     + [Reset Selected Rig Controls To Bind](https://github.com/Jennykinns/Jenks/wiki/reset-selected-rig-controls-to-bind)
 
 + [LookDev Tools](https://github.com/Jennykinns/Jenks/wiki/LookDev-Tools)
+    + [Magical Renamer:Reloaded](https://github.com/Jennykinns/Jenks/wiki/Magical-Renamer:-Reloaded)
+    + [Remove All References](https://github.com/Jennykinns/Jenks/wiki/remove-all-references)
+    + [Reference Published Geometry](https://github.com/Jennykinns/Jenks/wiki/reference-published-geometry)
+    + [Import Published Geometry from Alembic](https://github.com/Jennykinns/Jenks/wiki/Import-published-geometry-from-alembic)
+    + [Import Published Geometry from Maya File](https://github.com/Jennykinns/Jenks/wiki/import-published-geometry-from-maya-file)
+    + [Publish Asset LookDev](https://github.com/Jennykinns/Jenks/wiki/publish-asset-lookdev)
+    + [Setup LookDev Scene](https://github.com/Jennykinns/Jenks/wiki/setup-lookdev-scene)
+    + [Create New Basic Arnold Shader](https://github.com/Jennykinns/Jenks/wiki/create-new-basic-arnold-shader)
+    + [Create New Arnold Shader](https://github.com/Jennykinns/Jenks/wiki/create-new-arnold-shader)
+    + [Save WIP LookDev](https://github.com/Jennykinns/Jenks/wiki/save-wip-lookdev)
+    + [Load WIP LookDev](https://github.com/Jennykinns/Jenks/wiki/load-wip-lookdev)
 
 + [Animation Tools](https://github.com/Jennykinns/Jenks/wiki/Animation-Tools)
 
