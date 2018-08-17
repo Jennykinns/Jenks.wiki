@@ -26,7 +26,7 @@ NOTE: The folder structure should be:
 ./maya/scripts/Jenks/[lots of folders and files]
 ```
 
-* To get the menu in Maya, copy the userSetup.mel to the scripts folder as well. Or add the following to an existing userSetup file:
+To get the menu in Maya, copy the userSetup.mel to the scripts folder as well. Or add the following to an existing userSetup file:
 ```
 $mayaDir=`getenv "MAYA_APP_DIR"`;
 
