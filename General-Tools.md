@@ -19,3 +19,11 @@ Creating a new shot is the exact same (except go to ```Set Shot``` instead). The
 ## Magical Renamer: Reloaded
 Blah Blah, how to use it...
 
+
+## Other General Tools
+
+### Load Custom Node Plugins
+
+### Remove All References
+
+### Reload References
