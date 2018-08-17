@@ -23,8 +23,8 @@ Structures
 + [Import Published Geometry from Maya File](https://github.com/Jennykinns/Jenks/wiki/import-published-geometry-from-maya-file)
 + [Save WIP Geometry](https://github.com/Jennykinns/Jenks/wiki/save-wip-geometry)
 + [Load WIP Geometry](https://github.com/Jennykinns/Jenks/wiki/load-wip-geometry)
-    
 </p></details>
+<br>
 
 <details><summary>Rigging Tools</summary><p>
 
@@ -53,8 +53,8 @@ Structures
 + [Select Rig Geometry](https://github.com/Jennykinns/Jenks/wiki/select-rig-geometry)
 + [Reset All Rig Controls To Bind](https://github.com/Jennykinns/Jenks/wiki/reset-all-rig-controls-to-bind)
 + [Reset Selected Rig Controls To Bind](https://github.com/Jennykinns/Jenks/wiki/reset-selected-rig-controls-to-bind)
-
 </p></details>
+<br>
 
 <details><summary>LookDev Tools</summary><p>
 
@@ -69,8 +69,8 @@ Structures
 + [Create New Arnold Shader](https://github.com/Jennykinns/Jenks/wiki/create-new-arnold-shader)
 + [Save WIP LookDev](https://github.com/Jennykinns/Jenks/wiki/save-wip-lookdev)
 + [Load WIP LookDev](https://github.com/Jennykinns/Jenks/wiki/load-wip-lookdev)
-
 </p></details>
+<br>
 
 <details><summary>Animation Tools</summary><p>
 
@@ -92,8 +92,8 @@ Structures
 + [Select Rig Controls](https://github.com/Jennykinns/Jenks/wiki/select-rig-controls)
 + [Reset All Rig Controls To Bind](https://github.com/Jennykinns/Jenks/wiki/reset-all-rig-controls-to-bind)
 + [Reset Selected Rig Controls To Bind](https://github.com/Jennykinns/Jenks/wiki/reset-selected-rig-controls-to-bind)
-
 </p></details>
+<br>
 
 <details><summary>Lighting Tools</summary><p>
 
@@ -111,5 +111,4 @@ Structures
 + [Import Skydome Light](https://github.com/Jennykinns/Jenks/wiki/import-skydome-light)
 + [Save WIP Lighting Scene](https://github.com/Jennykinns/Jenks/wiki/Save-wip-lighting-scene)
 + [load WIP Lighting Scene](https://github.com/Jennykinns/Jenks/wiki/load-wip-lighting-scene)
-
 </p></details>
