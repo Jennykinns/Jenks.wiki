@@ -29,59 +29,6 @@ Alternatively you can manually create the folders necessary, the directory struc
         Time Editor
     workspace.mel
 ```
-### Assets
-The Asset directory will be populated automatically by any assets that are made within the pipeline, each asset gets a directory structure like this:
-```
-<AssetName>
-    lookDev
-        Published
-        WIP
-    model
-        Published
-        WIP
-    rig
-        Published
-        WIP
-            controlShapes
-            guides
-            skin
-    texture
-        Published
-            bump
-            diff
-            disp
-            masks
-            spc
-            spcRough
-            sss
-        WIP
-```
-
-### Shots
-Similarly the shots directory also gets populated automatically and has the following structure:
-```
-<ShotName>
-    anim
-        Playblasts
-        Published
-        WIP
-    layout
-        Published
-        WIP
-    lighting
-        Published
-        WIP
-    nuke
-    plates
-        misc
-        prep
-        raw
-        retime
-        roto
-        undistort
-    renders
-
-```
 
 ### workspace.mel
 The contents of this file should be:
