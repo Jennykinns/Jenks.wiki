@@ -13,6 +13,7 @@ Structures
 + [Modelling Tools](https://github.com/Jennykinns/Jenks/wiki/Modelling-Tools)
 
 + [Rigging Tools](https://github.com/Jennykinns/Jenks/wiki/Rigging-Tools)
+    + [Creating a Rig Script](https://github.com/Jennykinns/Jenks/wiki/Creating-a-Rig-Script)
 
 + [LookDev Tools](https://github.com/Jennykinns/Jenks/wiki/LookDev-Tools)
 
