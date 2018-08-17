@@ -1,5 +1,5 @@
 ### Shots
-Similarly the shots directory also gets populated automatically and has the following structure:
+Similar to assets, the shots directory gets populated automatically when a shot is created through the pipeline and has the following structure:
 ```
 <ShotName>
     anim
@@ -23,3 +23,5 @@ Similarly the shots directory also gets populated automatically and has the foll
     renders
 
 ```
+
+Just like the assets, the Published directory should stay clean and only contain the exported files and the WIP directory can be as messy as you want it.
