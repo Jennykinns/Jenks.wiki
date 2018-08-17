@@ -4,6 +4,10 @@
 
 [Setting up a project](https://github.com/Jennykinns/Jenks/wiki/Setting-up-a-project)
 
+[Assets](https://github.com/Jennykinns/Jenks/wiki/Assets)
+
+[Shots](https://github.com/Jennykinns/Jenks/wiki/Shots)
+
 [Tools](https://github.com/Jennykinns/Jenks/wiki/General-Tools)
 
 + [Modelling Tools](https://github.com/Jennykinns/Jenks/wiki/Modelling-Tools)
