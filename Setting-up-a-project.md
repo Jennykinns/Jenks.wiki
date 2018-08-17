@@ -1,7 +1,7 @@
 In order to keep files organised as well as for the scripts to perform various tasks automatically, the Maya project needs to be set up in a specific way.
 
 ## The Easy Method
-The simple way to set this up is to extract the contents of 'templateProject.zip' located in the repository and rename to your own project name.
+The simple way to set this up is to extract the contents of ```templateProject.zip``` located in the repository and rename to your own project name.
 
 ## The Manual Method
 Alternatively you can manually create the folders necessary, the directory structure is as follows:
