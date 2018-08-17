@@ -1,4 +1,4 @@
-Automatic Installation (Windows only)
+## Automatic Installation (Windows only)
 
 * Download the [latest installer](https://github.com/Jennykinns/Jenks/releases)
 * Run the installer, if necessary change the install directory to your Maya directory.
@@ -13,7 +13,7 @@ eval $command;
 ```
 
 
-### Manual Installation
+## Manual Installation
 
 * Download the [latest source release](https://github.com/Jennykinns/Jenks/releases), extract the contents to:
 ```
