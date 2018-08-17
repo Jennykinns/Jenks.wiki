@@ -2,7 +2,7 @@
 
 * Download the [latest installer](https://github.com/Jennykinns/Jenks/releases)
 * Run the installer, if necessary change the install directory to your Maya directory.
-* Optional: To avoid conflict of existing userSetup.mel file, manual installation may be required - to do this simply add the following lines to your userSetup.mel file:
+* Optional: To avoid conflict of existing ```userSetup.mel``` file, manual installation may be required - to do this simply add the following lines to your ```userSetup.mel``` file:
 ```
 $mayaDir=`getenv "MAYA_APP_DIR"`;
 
@@ -26,7 +26,7 @@ NOTE: The folder structure should be:
 ./maya/scripts/Jenks/[lots of folders and files]
 ```
 
-To get the menu in Maya, copy the userSetup.mel to the scripts folder as well. Or add the following to an existing userSetup file:
+To get the menu in Maya, copy the ```userSetup.mel``` to the scripts folder as well. Or add the following to an existing userSetup file:
 ```
 $mayaDir=`getenv "MAYA_APP_DIR"`;
 
