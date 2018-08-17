@@ -25,4 +25,4 @@ The Asset directory will be populated automatically by any assets that are made 
             sss
         WIP
 ```
-
+Ideally the Published directory should be clean and only contain the exported files, however WIP can contain any files in any structure (except rigging, more on that later)
