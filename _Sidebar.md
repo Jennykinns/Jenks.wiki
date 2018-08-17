@@ -4,13 +4,14 @@
 
 [Setting up a project](https://github.com/Jennykinns/Jenks/wiki/Setting-up-a-project)
 
-Structures
+<details><summary>Structures</summary><p>
+
 + [Assets](https://github.com/Jennykinns/Jenks/wiki/Assets)
-
 + [Shots](https://github.com/Jennykinns/Jenks/wiki/Shots)
+</p></details>
+<br>
 
-[Tools](https://github.com/Jennykinns/Jenks/wiki/General-Tools)
-
+[Creating and Setting an Asset or Shot](https://github.com/Jennykinns/Jenks/wiki/Creating-and-Setting-an-asset-or-shot)
 
 <details><summary>Modelling Tools</summary><p>
 
@@ -25,7 +26,6 @@ Structures
 + [Load WIP Geometry](https://github.com/Jennykinns/Jenks/wiki/load-wip-geometry)
 </p></details>
 <br>
-
 <details><summary>Rigging Tools</summary><p>
 
 + [Magical Renamer: Reloaded](https://github.com/Jennykinns/Jenks/wiki/Magical-Renamer:-Reloaded)
@@ -112,3 +112,4 @@ Structures
 + [Save WIP Lighting Scene](https://github.com/Jennykinns/Jenks/wiki/Save-wip-lighting-scene)
 + [load WIP Lighting Scene](https://github.com/Jennykinns/Jenks/wiki/load-wip-lighting-scene)
 </p></details>
+
